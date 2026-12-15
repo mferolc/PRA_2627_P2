@@ -39,11 +39,11 @@ class BSTree {
 		if(n != nullptr){
 			print_inorder(out, n->left);
 			out<<n->elem<<"";
-			print_inorder(out, n->rigth);
+			print_inorder(out, n->right);
 		}
 	}
 
-	BSNode<T>* remove(BSNode<T>* n, T e) const{
+	BSNode<T>* remove(BSNode<T>* n, T e){
                 if(n == nullptr){
                         throw std::runtime_error("Elemento no encontrado");
                 }else if(n->elem < e){
@@ -103,7 +103,7 @@ class BSTree {
 		return nelem;
 	}
 
-	T serach(T e) const{
+	T search(T e) const{
 		return search(root, e)->elem;
 	}
 
