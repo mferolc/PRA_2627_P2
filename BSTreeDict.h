@@ -23,7 +23,7 @@ class BSTreeDict: public Dict<V> {
 	BSTreeDict<V>& operator=(const BSTreeDict<V>&) = delete;
 	
 	void insert(std::string key, V value) override{
-                return tree->search(TableEntry<V>(key, value));
+                tree->search(TableEntry<V>(key, value));
         }
 
 
